@@ -1,2 +1,0 @@
-fondant : chocolat, beurre, sucre, oeufs
-cuisson: 12 minutes à 200 C
