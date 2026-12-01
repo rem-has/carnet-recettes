@@ -5,3 +5,6 @@ brouillons/
 #secret:jamais sur github
 .env
 notes.txt
+#logs
+*.log
+!garder.log
